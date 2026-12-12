@@ -1065,7 +1065,7 @@ mod tests {
                     descriptor.approval_policy.requirement,
                     ApprovalRequirement::SignedToken
                 );
-                assert!(!descriptor.approval_policy.accepted_types.is_empty());
+                assert_ne!(descriptor.approval_policy.accepted_types.len(), 0);
             }
         }
     }
